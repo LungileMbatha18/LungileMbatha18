@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111820"/>
+      <stop offset="1" stop-color="#202c34"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#78c7d2" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#78c7d2" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#78c7d2" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <path d="M0 250H1200" stroke="url(#line)" stroke-width="1"/>
+  <path d="M810 0L610 320M920 0L720 320M1030 0L830 320M1140 0L940 320" stroke="#83cbd5" stroke-opacity=".11"/>
+  <circle cx="1010" cy="115" r="145" fill="none" stroke="#83cbd5" stroke-opacity=".22"/>
+  <circle cx="1010" cy="115" r="105" fill="none" stroke="#83cbd5" stroke-opacity=".16"/>
+  <circle cx="1010" cy="115" r="65" fill="none" stroke="#83cbd5" stroke-opacity=".12"/>
+  <circle cx="1010" cy="115" r="5" fill="#83cbd5"/>
+  <text x="72" y="112" fill="#83cbd5" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="5">LUNGILE ANELE MBATHA</text>
+  <text x="68" y="177" fill="#f1f4f4" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">Building ideas into</text>
+  <text x="68" y="232" fill="#f1f4f4" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">useful technology.</text>
+  <text x="72" y="280" fill="#aab8bf" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">SOFTWARE • DIGITAL PRODUCTS • ENTREPRENEURSHIP</text>
+</svg>
